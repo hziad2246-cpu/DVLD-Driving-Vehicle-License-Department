@@ -25,3 +25,5 @@ A desktop management system built with **C#**, **Windows Forms**, and **SQL Serv
 
 ## Learning Context
 Built as part of a structured software engineering roadmap focused on modular design, separation of concerns, and end-to-end data flow before moving into APIs and full-stack web development.
+## Database Schema
+![DVLD Database Diagram](Database%20Digram.jpeg)
